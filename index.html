@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Text Summarizer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <nav class="navbar">
+
+        <div class="brand">
+            <div class="logo">U</div>
+            <span>Sumry<span class="brand-dot">.</span></span>
+        </div>
+
+        <div class="nav-center">
+            <span class="status-dot"></span>
+            AI SUMMARIZATION TOOL
+        </div>
+
+        <div class="nav-right">
+            <span class="model-tag">T5 SMALL</span>
+            <div class="profile">AI</div>
+        </div>
+
+    </nav>
+
+
+    <main class="main-container">
+
+        <section class="hero">
+
+            <div class="hero-badge">
+                <span>✦</span> INTELLIGENT TEXT PROCESSING
+            </div>
+
+            <h2>
+                Less text.<br>
+                <span>More meaning.</span>
+            </h2>
+
+            <p>
+                Transform lengthy content into clear, concise and meaningful
+                summaries with the power of AI.
+            </p>
+
+        </section>
+
+
+        <section class="workspace">
+
+            <!-- INPUT PANEL -->
+
+            <div class="panel input-panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <span class="panel-label">01 / INPUT</span>
+                        <h2>Original text</h2>
+                    </div>
+
+                    <button class="clear-btn" id="clearBtn">
+                        Clear all ↗
+                    </button>
+
+                </div>
+
+
+                <textarea
+                    id="inputText"
+                    placeholder="Paste your article, document or any lengthy text here...&#10;&#10;Let AI extract the key ideas for you."
+                ></textarea>
+
+
+                <div class="input-footer">
+
+                    <div class="counter">
+                        <span id="wordCount">0</span> words
+                        <span class="separator">·</span>
+                        <span id="charCount">0</span> characters
+                    </div>
+
+                    <span class="input-hint">Paste your content</span>
+
+                </div>
+
+
+                <button id="summarizeBtn" class="summarize-btn">
+
+                    <span class="sparkle">✦</span>
+                    <span id="btnText">Generate Summary</span>
+                    <span class="btn-arrow">→</span>
+
+                </button>
+
+                <p class="privacy-note">
+                    <span>✧</span> Powered by fine-tuned T5 model
+                </p>
+
+            </div>
+
+
+            <!-- OUTPUT PANEL -->
+
+            <div class="panel output-panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <span class="panel-label">02 / OUTPUT</span>
+                        <h2>AI Summary</h2>
+                    </div>
+
+                    <span class="result-badge">✦ GENERATED</span>
+
+                </div>
+
+
+                <div id="summaryOutput" class="summary-content">
+
+                    <div class="empty-state">
+
+                        <div class="empty-icon">✧</div>
+
+                        <h3>Your summary awaits</h3>
+
+                       
+                    </div>
+
+                </div>
+
+
+                <div class="output-footer">
+
+                    <span id="summaryStats">Ready to summarize</span>
+
+                    <button id="copyBtn" class="copy-btn">
+                        ▢ Copy summary
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="features">
+
+            <div class="feature">
+                <span class="feature-icon">✦</span>
+                <div>
+                    <h4>AI Powered</h4>
+                    <p>Fine-tuned T5 architecture</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span class="feature-icon">◈</span>
+                <div>
+                    <h4>Smart Extraction</h4>
+                    <p>Focus on essential information</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span class="feature-icon">⌁</span>
+                <div>
+                    <h4>Instant Results</h4>
+                    <p>Generate summaries in seconds</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <footer>
+            <p>NEURA © 2026 <span>·</span> BUILT WITH INTELLIGENCE</p>
+        </footer>
+
+    </main>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
